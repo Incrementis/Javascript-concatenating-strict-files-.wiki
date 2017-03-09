@@ -14,7 +14,7 @@ There are very well made tutorials based on grunt and gulp. Here are some recomm
 1. [Grunt JS: Quick Introduction](https://www.youtube.com/watch?v=sS4sTrd57t8)
 2. [Gulp JS: Quick Introduction (in 30 min) ](https://www.youtube.com/watch?v=mbRlB42vQP8)
 
-In the file "README_TO_GULP" is a quick explanation how to install and use gulp for this project. 
+In the file "**README_TO_GULP**" is a quick explanation how to install and use gulp for this project. 
 
 To concatenate the two files "**no strict.js**" and "**strict.js**" a file **"gulpfile.js"** is needed which can be downloaded from the code section of this github project. If not interested, there is no need to make all the work, because "**example1**" and "**example2**" contain already the results.
 
