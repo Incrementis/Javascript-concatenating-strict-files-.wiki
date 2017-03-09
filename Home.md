@@ -6,3 +6,12 @@ The sensitivity to script concatenation can be tested with the files in folder "
 Note that all files should be kept in the same folder so that the function of the code is guaranteed.
 
 ## Initial condition
+The content of two files were merged into one file with the help of gulp. These files are "**no strict.js**" and "**strict.js**".
+
+Gulp is a toolkit for automating time consuming processes in developement.
+There are very well made tutorials based on grunt and gulp. Here are some recommendable on youtube by Tech CBT:
+
+1. [Grunt JS: Quick Introduction](https://www.youtube.com/watch?v=sS4sTrd57t8)
+2. [Gulp JS: Quick Introduction (in 30 min) ](https://www.youtube.com/watch?v=mbRlB42vQP8)
+
+
