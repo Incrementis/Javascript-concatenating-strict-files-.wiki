@@ -19,3 +19,15 @@ In the file "**README_TO_GULP.txt**" is a quick explanation how to install and u
 To concatenate the two files "**no strict.js**" and "**strict.js**", a file **"gulpfile.js"** is needed which can be downloaded from the code section of this github project. If not interested, there is no need to make all the work, because "**example1**" and "**example2**" contain already the results.
 
 ## "example1"
+This contains the concatenated js code in the following sequence.
+* first  - "**no strict.js**"
+* second - "**strict.js**"
+
+The consequence is that the _**strict mode has no effect**_.
+
+## "example2"
+This contains the concatenated js code in the following sequence.
+* first  - "**strict.js**"
+* second - "**no strict.js**"
+
+The consequence is that the _**strict mode is activated**_.
