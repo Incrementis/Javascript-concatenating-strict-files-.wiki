@@ -31,3 +31,9 @@ This contains the concatenated js code in the following sequence.
 * second - "**no strict.js**"
 
 The consequence is that the _**strict mode is activated**_.
+
+## Solution
+There are two solutions for this kind of problem
+
+1. Avoid concatenating strict and nonstrict files
+2. Wrap the body of the concatenating files - LINK TO PROJECT (Still in Work)
