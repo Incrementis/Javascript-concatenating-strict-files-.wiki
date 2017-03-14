@@ -36,4 +36,4 @@ The consequence is that the _**strict mode is activated**_.
 There are two solutions for this kind of problem
 
 1. Avoid concatenating strict and nonstrict files
-2. Wrap the body of the concatenating files - LINK TO PROJECT (Still in Work)
+2. Wrap the body of the concatenating files - [Project](https://github.com/Incrementis/Javascript-wrapping-strict-mode-)
