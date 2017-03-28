@@ -35,5 +35,5 @@ The consequence is that the _**strict mode is activated**_.
 ## Solution
 There are two solutions for this kind of problem
 
-1. Avoid concatenating strict and nonstrict files
+1. Avoid concatenating strict with nonstrict files and vice versa
 2. Wrap the body of the concatenating files - [Project](https://github.com/Incrementis/Javascript-wrapping-strict-mode-)
