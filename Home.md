@@ -2,6 +2,8 @@
 
 <sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript">project!</a></sub>
 
+[:arrow_backward: PREVIOUS PROJECT](https://github.com/Incrementis/Javascript-strict-mode-/wiki)|
+[NEXT PROJECT  :arrow_forward: ](https://github.com/Incrementis/Javascript-wrapping-strict-mode-/wiki)
 ***
 
 It is important to understand that the strict mode _**works only**_ on top of a script or function. This trait should be taken in consideration when concatenating code from more than one different js files. 
